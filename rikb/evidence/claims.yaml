@@ -1,0 +1,16 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: The source revision contains 1 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T18:49:37Z'
+      valid_for_source_commit: 9d30eae2221a59edfc13714f05e5dc557c29657e

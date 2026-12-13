@@ -1,0 +1,7 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 9d30eae2221a59edfc13714f05e5dc557c29657e
+    related_evidence:
+      - EVID-001

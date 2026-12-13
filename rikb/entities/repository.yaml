@@ -1,0 +1,17 @@
+---
+id: REPO-001
+type: repository
+name: jenkins-pipeline-config
+purpose: The first-pass source inventory establishes file collection.
+repository_type:
+  - file collection
+languages_by_file_extension:
+  YAML: 1
+source_commit: 9d30eae2221a59edfc13714f05e5dc557c29657e
+confidence: High for source presence
+evidence:
+  - EVID-001
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

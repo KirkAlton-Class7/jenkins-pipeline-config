@@ -1,0 +1,8 @@
+---
+observations:
+  - id: EVID-001
+    type: git_metadata
+    source_id: SRC-001
+    quote_or_summary: The source revision contains 1 regular tracked files.
+    observed_at: '2026-12-13T18:49:37Z'
+    confidence: High
